@@ -1,0 +1,18 @@
+# Secrets — never commit your session cookie / auth tokens
+cookie.txt
+headers.json
+
+# Downloaded photos
+downloads/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
